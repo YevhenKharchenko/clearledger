@@ -4,8 +4,8 @@
 }
 
 .reviews-section-wrapper {
-  padding-top: 48px;
-  padding-bottom: 48px;
+  padding-top: 60px;
+  padding-bottom: 60px;
   max-width: 375px;
   margin-left: auto;
   margin-right: auto;
@@ -15,6 +15,10 @@
     padding-top: 80px;
     padding-bottom: 80px;
     max-width: 1440px;
+    background-image: url(../img/reviews/reviews-bg-desk.png);
+    background-repeat: no-repeat;
+    background-position: bottom 14px left 360px;
+    background-size: auto;
   }
 }
 
@@ -53,10 +57,8 @@
 }
 
 .reviews-list-item {
-  box-shadow: 2px 4px 6px 0 #c7f0f5;
-  background: #f5feff;
-  border-radius: 8px;
-  padding: 8px 16px;
+  border-radius: 16px;
+  padding: 16px;
   width: 100% !important;
   max-width: 272px;
   display: flex !important;
@@ -64,18 +66,33 @@
   gap: 16px;
   overflow: hidden;
 
+  &:nth-child(1) {
+    background: #43a228;
+  }
+
+  &:nth-child(2) {
+    background: #35b1c5;
+  }
+
+  &:nth-child(3) {
+    background: #b28c0e;
+  }
+
+  &:nth-child(4) {
+    background: #785cc3;
+  }
+
   @include media(desktop) {
-    max-width: 352px;
+    max-width: 544px;
   }
 }
 
 .reviews-item-text {
-  font-family: 'Urbanist', sans-serif;
-  font-style: italic;
+  font-family: 'Onest', sans-serif;
   font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
-  color: #2e4fe9;
+  color: #fff;
 
   @include media(desktop) {
     font-size: 18px;
@@ -83,12 +100,12 @@
 }
 
 .reviews-item-name {
-  font-family: 'Urbanist', sans-serif;
-  font-weight: 500;
+  font-family: 'Onest', sans-serif;
+  font-weight: 600;
   font-size: 18px;
   line-height: 1.5;
   text-align: right;
-  color: #0f227b;
+  color: #fbc95a;
 
   @include media(desktop) {
     font-size: 20px;

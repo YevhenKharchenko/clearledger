@@ -4,8 +4,8 @@
 }
 
 .gameplay-bg-wrapper {
-  padding-top: 48px;
-  padding-bottom: 48px;
+  padding-top: 60px;
+  padding-bottom: 60px;
   max-width: 375px;
   margin-left: auto;
   margin-right: auto;
@@ -14,6 +14,10 @@
     padding-top: 80px;
     padding-bottom: 80px;
     max-width: 1440px;
+    background-image: url(../img/gameplay/gameplay-bg-desk.png);
+    background-repeat: no-repeat;
+    background-position: bottom left 238px;
+    background-size: auto;
   }
 }
 
@@ -30,15 +34,15 @@
 
   @include media(desktop) {
     flex-direction: row-reverse;
-    justify-content: space-between;
-    align-items: start;
+    justify-content: end;
+    align-items: center;
+    gap: 128px;
   }
 }
 
 .gameplay-text-wrapper {
   @include media(desktop) {
     max-width: 544px;
-    margin-top: 80px;
   }
 }
 
@@ -53,76 +57,26 @@
 }
 
 .gameplay-text {
-  font-family: 'Urbanist', sans-serif;
+  font-family: 'Onest', sans-serif;
   font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
-  color: #0f227b;
+  color: #fff;
 
   @include media(desktop) {
     font-size: 18px;
   }
 }
 
-.gameplay-top-text {
-  margin-bottom: 16px;
+.gameplay-text-span {
+  color: #fbc95a;
 
-  @include media(desktop) {
-    margin-bottom: 24px;
-  }
-}
-
-.gameplay-list {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  margin-bottom: 16px;
-
-  @include media(desktop) {
-    margin-bottom: 24px;
-  }
-}
-
-.gameplay-list-item {
-  padding-left: 7px;
-  display: flex;
-  align-items: center;
-  gap: 7px;
-
-  @include media(desktop) {
-  }
-}
-
-.gameplay-item-circle {
-  background: #20ff00;
-  border-radius: 100%;
-  min-width: 10px;
-  width: 10px;
-  height: 10px;
-
-  @include media(desktop) {
-  }
-}
-
-.gameplay-item-text {
-  font-family: 'Urbanist', sans-serif;
-  font-weight: 500;
-  font-size: 18px;
-  line-height: 1.5;
-  color: #0f227b;
-
-  @include media(desktop) {
-    font-size: 20px;
-  }
-}
-
-.gameplay-bottom-text {
   @include media(desktop) {
   }
 }
 
 .gameplay-img {
   @include media(desktop) {
-    min-width: 448px;
+    min-width: 370px;
   }
 }

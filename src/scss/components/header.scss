@@ -1,5 +1,5 @@
 .header {
-  background: #0f227b;
+  background: #947fd8;
   padding: 6px 0;
   position: fixed;
   width: 100%;
@@ -40,16 +40,16 @@
   @include media(desktop) {
     display: flex;
     align-items: center;
-    gap: 36px;
+    gap: 22px;
   }
 }
 
 .nav-list-link {
-  font-family: 'Urbanist', sans-serif;
+  font-family: 'Onest', sans-serif;
   font-weight: 400;
   font-size: 18px;
   line-height: 1.5;
-  color: #dbfbff;
+  color: #fff;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -76,7 +76,7 @@
 }
 
 .close-icon {
-  fill: #dbfbff;
+  fill: #fff;
 }
 
 .close-btn {
